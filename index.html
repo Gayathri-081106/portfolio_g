@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gayathri | Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #0f2027, #1e3c4a, #2c5364);
+    color: #f1f1f1;
+    line-height: 1.6;
+}
+
+/* Container */
+.container {
+    max-width: 1050px;
+    margin: auto;
+    padding: 0 20px;
+}
+
+/* Navbar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 0;
+}
+
+nav h2 {
+    font-size: 24px;
+    color: #7fd6ff;
+    font-weight: 600;
+}
+
+nav ul {
+    list-style: none;
+}
+
+nav ul li {
+    display: inline-block;
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: #e6e6e6;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+nav ul li a:hover {
+    color: #7fd6ff;
+}
+
+/* Hero */
+header {
+    min-height: 55vh;
+    display: flex;
+    align-items: center;
+}
+
+.header-text h1 {
+    font-size: 44px;
+    margin-bottom: 6px;
+}
+
+.header-text span {
+    color: #7fd6ff;
+}
+
+.header-text p {
+    font-size: 16.5px;
+    color: #dcdcdc;
+    max-width: 520px;
+}
+
+/* Section base */
+section {
+    padding: 38px 0;
+    border-top: 1px solid rgba(255,255,255,0.06);
+}
+
+section h2 {
+    font-size: 28px;
+    margin-bottom: 14px;
+    color: #7fd6ff;
+}
+
+/* About */
+.about p {
+    max-width: 800px;
+    font-size: 15.8px;
+}
+
+/* Skills */
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+}
+
+.skill-box {
+    background: rgba(255,255,255,0.06);
+    padding: 14px 16px;
+    border-radius: 10px;
+}
+
+.skill-box h4 {
+    font-size: 15px;
+    margin-bottom: 4px;
+    color: #ffffff;
+}
+
+.skill-box p {
+    font-size: 14.5px;
+    color: #dcdcdc;
+}
+
+/* Projects */
+.projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 18px;
+}
+
+.project-box {
+    background: rgba(255, 255, 255, 0.06);
+    padding: 16px;
+    border-radius: 12px;
+}
+
+.project-box h4 {
+    margin-bottom: 6px;
+}
+
+/* Achievements */
+.achievements li {
+    margin-bottom: 6px;
+    font-size: 15px;
+}
+
+/* Contact */
+.contact p {
+    font-size: 15.5px;
+    margin-bottom: 6px;
+}
+
+.contact a {
+    color: #7fd6ff;
+    text-decoration: none;
+}
+
+.contact a:hover {
+    text-decoration: underline;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 16px 0;
+    color: #cfcfcf;
+    font-size: 13px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    header {
+        min-height: 45vh;
+    }
+
+    .header-text h1 {
+        font-size: 34px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <nav>
+        <h2>Gayathri</h2>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</div>
+
+<header id="home">
+    <div class="container header-text">
+        <h1>Hi, I'm <span>Gayathri</span></h1>
+        <p>Aspiring UI/UX Designer and Full Stack Developer</p>
+    </div>
+</header>
+
+<section id="about" class="about">
+    <div class="container">
+        <h2>About Me</h2>
+        <p>
+            I’m a Computer Science and Engineering student with a strong interest in
+            full-stack development and UI/UX design. I enjoy creating clean,
+            user-friendly applications and continuously improving my technical skills.
+        </p>
+    </div>
+</section>
+
+<section id="skills">
+    <div class="container">
+        <h2>Skills</h2>
+        <div class="skills-grid">
+            <div class="skill-box">
+                <h4>UI / UX</h4>
+                <p>Web & App Interface Design</p>
+            </div>
+            <div class="skill-box">
+                <h4>Programming</h4>
+                <p>C, Python (Basics), Java (Basics)</p>
+            </div>
+            <div class="skill-box">
+                <h4>Web</h4>
+                <p>HTML, CSS</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="projects">
+    <div class="container">
+        <h2>Projects</h2>
+        <div class="projects">
+            <div class="project-box">
+                <h4>Figma Designs</h4>
+                <p>Cofftea Website – Prototype & Wireframe</p>
+                <p>Social Media Page Designs</p>
+            </div>
+            <div class="project-box">
+                <h4>HTML Project</h4>
+                <p>Simple Registration Page</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section>
+    <div class="container">
+        <h2>Achievements</h2>
+        <ul class="achievements">
+            <li>🏆 Winner – BIT CELESTA'25</li>
+            <li> Participated – BIT Hack'25 </li>
+        </ul>
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <div class="container">
+        <h2>Contact Me</h2>
+        <p>Email: gayathria.cs@bitsathy.ac.in</p>
+        <p>Phone: 9342886147</p>
+        <p>
+            LinkedIn:
+            <a href="https://www.linkedin.com/in/gayathri-a-a58466355/" target="_blank">
+                linkedin.com/in/gayathri-a-a58466355
+            </a>
+        </p>
+        <p>
+            GitHub:
+            <a href="https://github.com/gayathri081106" target="_blank">
+                github.com/gayathri081106
+            </a>
+        </p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2025 Gayathri | Elegant Portfolio</p>
+</footer>
+
+</body>
+</html>
